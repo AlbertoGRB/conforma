@@ -1,0 +1,39 @@
+# Os dois motores da Receita, para uso local e para o CI.
+#   docker compose --env-file versao.env -f compose.yml up --build -d --wait
+# Portas de host: 18080 (regime regular) e 18082 (Simples Nacional), só em 127.0.0.1.
+# As imagens rodam como uid 10001, com sistema de arquivos somente leitura e /tmp em tmpfs.
+# O /tmp precisa de exec: o driver do SQLite extrai a biblioteca nativa para lá.
+
+x-motor: &motor
+  read_only: true
+  restart: "no"
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  mem_limit: 1g
+  tmpfs:
+    - /tmp:rw,exec,nosuid,nodev,size=64m,mode=1777
+
+services:
+  motor-regime-regular:
+    <<: *motor
+    image: conforma/motor-regime-regular:local
+    build:
+      context: .
+      dockerfile: regime-regular/Dockerfile
+      args:
+        TAG: ${REGIME_REGULAR_TAG:-}
+        COMMIT: ${REGIME_REGULAR_COMMIT:-}
+    ports:
+      - "127.0.0.1:18080:8080"
+
+  motor-simples:
+    <<: *motor
+    image: conforma/motor-simples-nacional:local
+    build:
+      context: .
+      dockerfile: simples-nacional/Dockerfile
+      args:
+        TAG: ${SIMPLES_NACIONAL_TAG:-}
+        COMMIT: ${SIMPLES_NACIONAL_COMMIT:-}
+    ports:
+      - "127.0.0.1:18082:8082"

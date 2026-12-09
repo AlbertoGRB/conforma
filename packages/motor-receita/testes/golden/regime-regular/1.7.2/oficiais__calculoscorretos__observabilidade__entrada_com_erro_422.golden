@@ -1,0 +1,25 @@
+{
+  "caso": "oficiais__calculoscorretos__observabilidade__entrada_com_erro_422",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "POST",
+  "rota": "/observabilidade/regime-geral",
+  "status": 422,
+  "resposta": {
+    "detail": "O cálculo contém 1 erro(s).",
+    "instance": "/api/calculadora/observabilidade/regime-geral",
+    "status": 422,
+    "title": "Erros no processamento do cálculo",
+    "type": "about:blank",
+    "timestamp": "<data-hora>",
+    "errors": [
+      {
+        "type": "http://motor/calculadora/observabilidade/erros?codigo=VAL-006",
+        "title": "Valor acima do máximo permitido",
+        "code": "VAL-006",
+        "pointer": "#/municipio",
+        "detail": "Campo 'municipio' must be less than or equal to 9999999, recebido: '12000130'"
+      }
+    ]
+  }
+}

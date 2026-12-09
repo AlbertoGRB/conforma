@@ -1,0 +1,16 @@
+{
+  "metodo": "POST",
+  "rota": "/base-calculo/base-calculo-unificada-nfse",
+  "tipo": "application/json",
+  "corpo": {
+    "anoFatoGerador": 2026,
+    "opSimpNac": 1,
+    "situacao": "comum",
+    "vServ": 1000.0,
+    "vDescIncond": 0.0,
+    "vISSQN": 20.0,
+    "vPIS": 0.0,
+    "vCOFINS": 0.0
+  },
+  "statusNaProva": 200
+}

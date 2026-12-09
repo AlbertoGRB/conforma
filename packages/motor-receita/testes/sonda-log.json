@@ -1,0 +1,16 @@
+{
+  "descricao": "CPF fictício e mal formado (não existe). Serve só para provar que nenhum valor de campo do XML sai no log.",
+  "cpf": "000.111.222-33",
+  "cpfSemMascara": "00011122233",
+  "xml": "<?xml version='1.0' encoding='UTF-8'?><NFe xmlns=\"http://www.portalfiscal.inf.br/nfe\"><infNFe><dest><CPF>000.111.222-33</CPF></dest></infNFe></NFe>",
+  "respostaDoMotor": "Erro na validação do XML: Erro na linha 12, coluna 7: cvc-pattern-valid: O valor '000.111.222-33' não é válido de acordo com o padrão '[0-9]{11}' para o tipo 'TCpf'.",
+  "cpfLetras": "CPFFICT123X",
+  "resposta422Gravada": {
+    "detail": "Erro na validação do XML: Erro na linha 31, coluna 44: cvc-pattern-valid: Value 'CPFFICT123X' is not facet-valid with respect to pattern '[0-9]{11}' for type 'TCpf'.",
+    "instance": "/api/calculadora/xml/validate",
+    "status": 422,
+    "title": "Erro de validação de XML",
+    "type": "http://motor/errors/erro-xml",
+    "timestamp": "2026-11-24T19:57:09Z"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "metodo": "GET",
+  "rota": "/nfse/situacoes-classificacoes-tributarias?nbs=101011100&data=2026-11-10",
+  "tipo": "application/json",
+  "corpo": null,
+  "statusNaProva": 200
+}

@@ -1,0 +1,16 @@
+{
+  "caso": "prova__nota-18308-fora-do-leiaute__01-xml-validate",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "POST",
+  "rota": "/xml/validate?tipo=nfe&subtipo=nota",
+  "status": 422,
+  "resposta": {
+    "detail": "Erro na validação do XML: Erro na linha 118, coluna 29: cvc-complex-type.2.4.a: Foi detectado um conteúdo inválido começando com o elemento cClassTrib. Era esperado um dos CST.",
+    "instance": "/api/calculadora/xml/validate",
+    "status": 422,
+    "title": "Erro de validação de XML",
+    "type": "http://motor/errors/erro-xml",
+    "timestamp": "<data-hora>"
+  }
+}

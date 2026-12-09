@@ -1,0 +1,11 @@
+{
+  "cnpj": "11222333000181",
+  "razao_social": "EMPRESA FICTICIA MEI",
+  "nome_fantasia": "MEI FICTICIO",
+  "uf": "RJ",
+  "codigo_municipio_ibge": 3304557,
+  "descricao_situacao_cadastral": "ATIVA",
+  "opcao_pelo_simples": true,
+  "opcao_pelo_mei": true,
+  "qsa": [{ "nome_socio": "MEI FICTICIO PESSOA" }]
+}

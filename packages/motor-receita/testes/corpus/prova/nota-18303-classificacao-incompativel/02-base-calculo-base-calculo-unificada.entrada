@@ -1,0 +1,21 @@
+{
+  "metodo": "POST",
+  "rota": "/base-calculo/base-calculo-unificada",
+  "tipo": "application/json",
+  "corpo": {
+    "anoFatoGerador": 2026,
+    "tipoDocumento": 55,
+    "natureza": "bem",
+    "vProd": 1000.0,
+    "vFrete": 0.0,
+    "vSeg": 0.0,
+    "vOutro": 0.0,
+    "vDesc": 0.0,
+    "vICMS": 0.0,
+    "vFCP": 0.0,
+    "vPIS": 0.0,
+    "vCOFINS": 0.0,
+    "vIS": 0
+  },
+  "statusNaProva": 200
+}

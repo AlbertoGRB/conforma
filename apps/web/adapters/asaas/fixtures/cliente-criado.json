@@ -1,0 +1,10 @@
+{
+  "object": "customer",
+  "id": "cus_000005401844",
+  "dateCreated": "2026-11-25",
+  "name": "Contabil Aurora Ltda",
+  "email": "financeiro@aurora.exemplo.test",
+  "cpfCnpj": "11222333000181",
+  "notificationDisabled": false,
+  "deleted": false
+}

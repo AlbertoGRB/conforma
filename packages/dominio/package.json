@@ -1,0 +1,13 @@
+{
+  "name": "@conforma/dominio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./*": "./src/*/index.ts"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "xml-crypto": "^6.4.0"
+  }
+}

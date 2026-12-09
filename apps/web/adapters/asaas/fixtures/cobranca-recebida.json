@@ -1,0 +1,15 @@
+{
+  "object": "payment",
+  "id": "pay_080225913251",
+  "customer": "cus_000005401844",
+  "subscription": "sub_vqzkjvhg6l3b0t4e",
+  "value": 297.9,
+  "netValue": 294.91,
+  "billingType": "PIX",
+  "status": "RECEIVED",
+  "dueDate": "2026-12-08",
+  "paymentDate": "2026-12-07",
+  "clientPaymentDate": "2026-12-07",
+  "invoiceUrl": "https://sandbox.asaas.com/i/080225913251",
+  "deleted": false
+}

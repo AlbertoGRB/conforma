@@ -1,0 +1,8 @@
+node_modules
+.next
+dist
+coverage
+pnpm-lock.yaml
+prova-motor
+specs
+scripts/guardas/fixtures

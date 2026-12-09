@@ -1,0 +1,57 @@
+# Portão público do Supabase no Railway: faz o papel do Kong do Supabase.
+# Só o servidor do Conforma tem a chave (o navegador não fala com o Supabase), então toda rota
+# exige o cabeçalho apikey com a chave anon ou a service_role. Ficam abertas só as que o
+# navegador abre sozinho: o link dos e-mails do login e os links assinados de arquivo.
+# Sem log de acesso: a URL desses links leva o token.
+
+{
+	admin off
+	auto_https off
+	persist_config off
+}
+
+(servicos) {
+	handle_path /auth/v1/* {
+		reverse_proxy {$LOGIN_URL}
+	}
+	handle_path /rest/v1/* {
+		reverse_proxy {$CONSULTAS_URL}
+	}
+	handle_path /storage/v1/* {
+		reverse_proxy {$ARQUIVOS_URL}
+	}
+	handle {
+		respond 404
+	}
+}
+
+:{$PORT} {
+	handle /saude {
+		respond "ok" 200
+	}
+
+	# Modelos dos e-mails do login, lidos pelo GoTrue.
+	handle_path /modelos/* {
+		root * /srv/modelos
+		file_server
+	}
+
+	@aberta path /auth/v1/verify /auth/v1/callback /auth/v1/authorize /storage/v1/object/sign/* /storage/v1/object/upload/sign/*
+	handle @aberta {
+		import servicos
+	}
+
+	@chave_anon header apikey {$ANON_KEY}
+	handle @chave_anon {
+		import servicos
+	}
+
+	@chave_servico header apikey {$SERVICE_ROLE_KEY}
+	handle @chave_servico {
+		import servicos
+	}
+
+	handle {
+		respond 401
+	}
+}

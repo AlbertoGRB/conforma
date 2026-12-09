@@ -1,0 +1,33 @@
+{
+  "caso": "simples__08-nao-calculado-inadmissivel-no-documento",
+  "motor": "simples-nacional",
+  "versao": "1.0.2",
+  "metodo": "POST",
+  "rota": "/observabilidade/simples-nacional",
+  "status": 200,
+  "resposta": {
+    "oper": {
+      "data": "2027-03-15",
+      "tpDoc": "55",
+      "CRT": "1"
+    },
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "NAO_CALCULADO",
+        "motivoEstado": {
+          "codigo": "CATIVSN_INADMISSIVEL_NO_DOCUMENTO",
+          "descricao": "A atividade '07' não é admitida no tipo de documento NF-e (tpDoc 55); o IBS e a CBS do item não são calculados."
+        },
+        "tribCalc": {
+          "vRBSNitem": "950.00",
+          "tpRBSN": 1,
+          "tpRBSNDescricao": "Receita bruta - interna"
+        }
+      }
+    ],
+    "total": {
+      "vRBSNtot": "950.00"
+    }
+  }
+}

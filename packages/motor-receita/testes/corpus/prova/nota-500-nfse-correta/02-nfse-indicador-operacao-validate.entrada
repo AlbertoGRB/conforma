@@ -1,0 +1,12 @@
+{
+  "metodo": "POST",
+  "rota": "/nfse/indicador-operacao/validate",
+  "tipo": "application/json",
+  "corpo": {
+    "cIndOp": "100301",
+    "cClassTrib": "000001",
+    "nbs": "115013000",
+    "dataOcorrenciaFatoGerador": "2026-11-10"
+  },
+  "statusNaProva": 200
+}

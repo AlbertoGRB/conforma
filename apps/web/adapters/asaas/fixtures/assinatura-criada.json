@@ -1,0 +1,14 @@
+{
+  "object": "subscription",
+  "id": "sub_vqzkjvhg6l3b0t4e",
+  "dateCreated": "2026-11-25",
+  "customer": "cus_000005401844",
+  "billingType": "UNDEFINED",
+  "cycle": "MONTHLY",
+  "value": 297.9,
+  "nextDueDate": "2026-12-08",
+  "description": "Conforma - plano Escritorio",
+  "status": "ACTIVE",
+  "deleted": false,
+  "externalReference": "ea000000-0000-4000-8000-000000000001"
+}

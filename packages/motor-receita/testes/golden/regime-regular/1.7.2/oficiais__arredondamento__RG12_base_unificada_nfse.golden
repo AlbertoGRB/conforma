@@ -1,0 +1,14 @@
+{
+  "caso": "oficiais__arredondamento__RG12_base_unificada_nfse",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "POST",
+  "rota": "/base-calculo/base-calculo-unificada-nfse",
+  "status": 200,
+  "resposta": {
+    "avisos": [],
+    "baseRG": 333.32,
+    "baseSN": null,
+    "erros": []
+  }
+}

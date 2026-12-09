@@ -1,0 +1,11 @@
+{
+  "instance": {
+    "instanceName": "conforma-9f2c",
+    "instanceId": "b7d1a5c2-0000-4000-8000-000000000001",
+    "integration": "WHATSAPP-BAILEYS",
+    "status": "created"
+  },
+  "hash": "A3F1C2D4-0000-4000-8000-00000000AAAA",
+  "webhook": {},
+  "settings": { "rejectCall": false, "groupsIgnore": true }
+}

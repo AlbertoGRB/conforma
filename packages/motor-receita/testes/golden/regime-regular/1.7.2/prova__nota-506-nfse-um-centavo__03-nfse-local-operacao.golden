@@ -1,0 +1,16 @@
+{
+  "caso": "prova__nota-506-nfse-um-centavo__03-nfse-local-operacao",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "GET",
+  "rota": "/nfse/local-operacao?cIndOp=100301&dataOcorrenciaFatoGerador=2026-11-10",
+  "status": 200,
+  "resposta": {
+    "cIndOp": "100301",
+    "codigoLocalFornecimento": 11,
+    "codigoLocalIncidencia": 2,
+    "dataOcorrenciaFatoGerador": "2026-11-10",
+    "localFornecimento": "Local do domicílio principal do adquirente residente ou domiciliado no País. Nas aquisições indicadas no art. 11, §4º, II, considera-se domicílio principal do adquirente o estabelecimento matriz",
+    "localIncidencia": "Endereço do Tomador/Adquirente"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "caso": "prova__nota-503-nfse-indicador-de-imovel__03-nfse-indicador-operacao",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "GET",
+  "rota": "/nfse/indicador-operacao?dataOcorrenciaFatoGerador=2026-11-10&nbs=115013000",
+  "status": 200,
+  "resposta": [
+    {
+      "adquirenteExterior": false,
+      "cIndOp": "050101",
+      "codigoLocalFornecimento": 5,
+      "codigoLocalIncidencia": 3,
+      "localFornecimento": "Estabelecimento do fornecedor como local da prestação",
+      "localIncidencia": "Estabelecimento do Prestador/Fornecedor",
+      "prestacaoServicoOnerosa": true,
+      "tipoOperacao": "Serviço prestado fisicamente sobre bem móvel material"
+    },
+    {
+      "adquirenteExterior": false,
+      "cIndOp": "050102",
+      "codigoLocalFornecimento": 2,
+      "codigoLocalIncidencia": 2,
+      "localFornecimento": "Local da prestação do serviço diverso do estabelecimento do fornecedor",
+      "localIncidencia": "Endereço do Tomador/Adquirente",
+      "prestacaoServicoOnerosa": true,
+      "tipoOperacao": "Serviço prestado fisicamente sobre bem móvel material"
+    },
+    {
+      "adquirenteExterior": false,
+      "cIndOp": "050103",
+      "codigoLocalFornecimento": 3,
+      "codigoLocalIncidencia": 1,
+      "localFornecimento": "Endereço do destinatário",
+      "localIncidencia": "Endereço do Destinatário",
+      "prestacaoServicoOnerosa": true,
+      "tipoOperacao": "Serviço prestado fisicamente sobre bem móvel material"
+    },
+    {
+      "adquirenteExterior": false,
+      "cIndOp": "050104",
+      "codigoLocalFornecimento": 1,
+      "codigoLocalIncidencia": 4,
+      "localFornecimento": "Endereço diverso do fornecedor, adquirente ou destinatário",
+      "localIncidencia": "Local da Prestação",
+      "prestacaoServicoOnerosa": true,
+      "tipoOperacao": "Serviço prestado fisicamente sobre bem móvel material"
+    },
+    {
+      "adquirenteExterior": false,
+      "cIndOp": "100301",
+      "codigoLocalFornecimento": 11,
+      "codigoLocalIncidencia": 2,
+      "localFornecimento": "Local do domicílio principal do adquirente residente ou domiciliado no País. Nas aquisições indicadas no art. 11, §4º, II, considera-se domicílio principal do adquirente o estabelecimento matriz",
+      "localIncidencia": "Endereço do Tomador/Adquirente",
+      "prestacaoServicoOnerosa": true,
+      "tipoOperacao": "Demais serviços, em operações onerosas"
+    }
+  ]
+}

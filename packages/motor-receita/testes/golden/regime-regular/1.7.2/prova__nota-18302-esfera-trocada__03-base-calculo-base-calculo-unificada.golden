@@ -1,0 +1,14 @@
+{
+  "caso": "prova__nota-18302-esfera-trocada__03-base-calculo-base-calculo-unificada",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "POST",
+  "rota": "/base-calculo/base-calculo-unificada",
+  "status": 200,
+  "resposta": {
+    "avisos": [],
+    "baseIS": 250.00,
+    "baseRG": 250.00,
+    "baseSN": 250.00
+  }
+}

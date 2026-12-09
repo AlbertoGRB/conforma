@@ -1,0 +1,18 @@
+{
+  "cnpj": "12ABC34501DE35",
+  "razao_social": "EMPRESA ALFANUMERICA FICTICIA SA",
+  "nome_fantasia": "",
+  "situacao_cadastral": "Ativa",
+  "uf": "MG",
+  "municipio": "BELO HORIZONTE",
+  "codigo_municipio": "4123",
+  "opcao_simples": "N",
+  "opcao_mei": "N",
+  "QSA": [
+    {
+      "nome_socio": "SOCIA FICTICIA DE OLIVEIRA",
+      "cnpj_cpf_socio": "***654321**",
+      "qualificacao_socio": "Diretor"
+    }
+  ]
+}

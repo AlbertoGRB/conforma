@@ -1,0 +1,49 @@
+{
+  "metodo": "POST",
+  "rota": "/observabilidade/simples-nacional",
+  "tipo": "application/json",
+  "descricao": "Três itens com bases e alíquotas diferentes.",
+  "esperado": {
+    "status": 200,
+    "estado": "CALCULADO"
+  },
+  "corpo": {
+    "id": "sim",
+    "versao": "1.0.0",
+    "data": "2027-03-15",
+    "tpDoc": "55",
+    "CRT": "1",
+    "itens": [
+      {
+        "numero": 1,
+        "cAtivSN": "01",
+        "cClassTrib": "000001",
+        "ncm": "22030000",
+        "baseCalculo": "950.00",
+        "valorImpostoSeletivo": "0.00",
+        "pIBSSN": "1.25",
+        "pCBSSN": "2.75"
+      },
+      {
+        "numero": 2,
+        "cAtivSN": "01",
+        "cClassTrib": "000001",
+        "ncm": "22030000",
+        "baseCalculo": "100.00",
+        "valorImpostoSeletivo": "0.00",
+        "pIBSSN": "1.25",
+        "pCBSSN": "2.75"
+      },
+      {
+        "numero": 3,
+        "cAtivSN": "01",
+        "cClassTrib": "000001",
+        "ncm": "22030000",
+        "baseCalculo": "10.50",
+        "valorImpostoSeletivo": "0.00",
+        "pIBSSN": "0.5",
+        "pCBSSN": "1.5"
+      }
+    ]
+  }
+}

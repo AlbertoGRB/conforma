@@ -1,0 +1,8 @@
+{
+  "repositorio": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse.git",
+  "tag": "1.0.0",
+  "commit": "8d79e6b2f7fad6375340afcb51c85ed370c64a14",
+  "go": "go1.27.0",
+  "funcao": "danfseWasm.gerarPdf(JSON {xml, stc, canhoto}) -> {pdf (base64), size} | {error}",
+  "sha256": "35426a6dd11d6f4dfdc01ccc348d993d8d80be2ac405dd4900d71d6dc9f7328d"
+}

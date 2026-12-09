@@ -1,0 +1,23 @@
+{
+ "nota-18300-correta.xml": null,
+ "nota-18301-cbs-errada.xml": "cbs",
+ "nota-18302-esfera-trocada.xml": "esfera",
+ "nota-18303-classificacao-incompativel.xml": "classificacao",
+ "nota-18304-desconto-fora-da-base.xml": "desconto",
+ "nota-18305-total-nao-fecha.xml": "total",
+ "nota-18306-grupo-ausente.xml": "grupo",
+ "nota-18307-um-centavo.xml": "centavo",
+ "nota-18308-fora-do-leiaute.xml": "leiaute",
+ "nota-18309-correta-2027-simulada.xml": null,
+ "nota-500-nfse-correta.xml": null,
+ "nota-501-nfse-cbs-errada.xml": "cbs",
+ "nota-502-nfse-local-do-prestador.xml": "local",
+ "nota-503-nfse-indicador-de-imovel.xml": "indicador",
+ "nota-504-nfse-obra-sem-reducao.xml": "classificacao",
+ "nota-505-nfse-desconto-fora-da-base.xml": "desconto",
+ "nota-506-nfse-um-centavo.xml": "centavo",
+ "nota-507-nfse-total-nao-fecha.xml": "total",
+ "nota-508-nfse-fora-do-leiaute.xml": "leiaute",
+ "nota-509-nfse-prestador-do-simples.xml": "manual",
+ "nota-510-nfse-correta-2027-simulada.xml": null
+}

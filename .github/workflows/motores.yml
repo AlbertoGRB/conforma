@@ -1,0 +1,148 @@
+name: Motores
+
+on:
+  pull_request:
+    paths:
+      - "deploy/motores/**"
+      - "packages/motor-receita/**"
+      - "packages/dominio/src/motor/**"
+      - ".github/workflows/motores.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: motores-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  COMPOSE: docker compose --env-file deploy/motores/versao.env -f deploy/motores/compose.yml
+  MOTOR_REGIME_URL: http://localhost:18080
+  MOTOR_SIMPLES_URL: http://localhost:18082
+
+jobs:
+  testes-oficiais:
+    name: Testes oficiais (${{ matrix.motor }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        motor: [regime-regular, simples-nacional]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Construir o estágio teste (roda os testes Maven da Receita)
+        run: |
+          set -eu
+          set -a; . deploy/motores/versao.env; set +a
+          case "${{ matrix.motor }}" in
+            regime-regular) TAG="$REGIME_REGULAR_TAG"; COMMIT="$REGIME_REGULAR_COMMIT" ;;
+            simples-nacional) TAG="$SIMPLES_NACIONAL_TAG"; COMMIT="$SIMPLES_NACIONAL_COMMIT" ;;
+          esac
+          docker build --target teste \
+            --build-arg "TAG=$TAG" --build-arg "COMMIT=$COMMIT" \
+            -f "deploy/motores/${{ matrix.motor }}/Dockerfile" deploy/motores
+
+      - name: Build com commit errado precisa falhar
+        run: |
+          set -eu
+          set -a; . deploy/motores/versao.env; set +a
+          case "${{ matrix.motor }}" in
+            regime-regular) TAG="$REGIME_REGULAR_TAG" ;;
+            simples-nacional) TAG="$SIMPLES_NACIONAL_TAG" ;;
+          esac
+          if docker build --target construcao \
+            --build-arg "TAG=$TAG" \
+            --build-arg "COMMIT=0000000000000000000000000000000000000000" \
+            -f "deploy/motores/${{ matrix.motor }}/Dockerfile" deploy/motores; then
+            echo "O build aceitou um commit que não bate com a tag" >&2
+            exit 1
+          fi
+
+  imagens:
+    name: Imagens, compose e smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Construir as duas imagens
+        run: ${{ env.COMPOSE }} build
+
+      - name: Subir os motores
+        run: ${{ env.COMPOSE }} up -d --wait --wait-timeout 120
+
+      - name: Smoke das versões
+        run: |
+          set -eu
+          set -a; . deploy/motores/versao.env; set +a
+          regime="$(curl -fsS --max-time 10 http://localhost:18080/api/calculadora/dados-abertos/versao | jq -r .versaoApp)"
+          simples="$(curl -fsS --max-time 10 http://localhost:18082/api/versao | jq -r .versaoApp)"
+          echo "regime regular: $regime (esperado $REGIME_REGULAR_TAG)"
+          echo "simples nacional: $simples (esperado $SIMPLES_NACIONAL_TAG)"
+          test "$regime" = "$REGIME_REGULAR_TAG"
+          test "$simples" = "$SIMPLES_NACIONAL_TAG"
+
+      - name: Rodar como não-root e sem escrita em /app, na imagem (sem --read-only)
+        run: |
+          set -eu
+          for imagem in conforma/motor-regime-regular:local conforma/motor-simples-nacional:local; do
+            test "$(docker run --rm --entrypoint id "$imagem" -u)" = "10001"
+            if docker run --rm --entrypoint sh "$imagem" -c 'touch /app/x'; then
+              echo "$imagem deixa o uid 10001 gravar em /app: corrija as permissões no Dockerfile" >&2
+              exit 1
+            fi
+          done
+          for servico in motor-regime-regular motor-simples; do
+            ${{ env.COMPOSE }} exec -T "$servico" sh -c 'touch /tmp/teste'
+          done
+
+      - name: Preparar o Node
+        if: hashFiles('packages/motor-receita/package.json') != ''
+        run: corepack enable
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        if: hashFiles('packages/motor-receita/package.json') != ''
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Entradas oficiais do regime regular, no commit fixado
+        run: |
+          set -eu
+          set -a; . deploy/motores/versao.env; set +a
+          destino="$RUNNER_TEMP/regime-regular"
+          # Pelo commit, não pela tag: a Receita já republicou a 1.7.2 com outro commit.
+          git init --quiet "$destino"
+          git -C "$destino" fetch --quiet --depth 1 \
+            https://github.com/ReceitaFederal/calculadora-rtc-regime-regular.git "$REGIME_REGULAR_COMMIT"
+          git -C "$destino" checkout --quiet FETCH_HEAD
+          real="$(git -C "$destino" rev-parse HEAD)"
+          if [ "$real" != "$REGIME_REGULAR_COMMIT" ]; then
+            echo "O commit baixado é $real, esperado $REGIME_REGULAR_COMMIT" >&2
+            exit 1
+          fi
+          test -d "$destino/src/test/resources/entradas"
+          echo "ENTRADAS_OFICIAIS_DIR=$destino/src/test/resources/entradas" >> "$GITHUB_ENV"
+
+      - name: Suíte de integração do adaptador
+        if: hashFiles('packages/motor-receita/package.json') != ''
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm --filter @conforma/motor-receita test:integracao
+
+      - name: Sonda de CPF no log dos motores
+        run: bash deploy/motores/sonda-log.sh
+
+      - name: Logs dos motores
+        if: failure()
+        run: ${{ env.COMPOSE }} logs --no-color --tail 200
+
+      - name: Derrubar os motores
+        if: always()
+        run: ${{ env.COMPOSE }} down --volumes

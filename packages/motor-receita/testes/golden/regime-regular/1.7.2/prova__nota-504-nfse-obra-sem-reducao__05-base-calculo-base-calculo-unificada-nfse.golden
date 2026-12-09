@@ -1,0 +1,14 @@
+{
+  "caso": "prova__nota-504-nfse-obra-sem-reducao__05-base-calculo-base-calculo-unificada-nfse",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "POST",
+  "rota": "/base-calculo/base-calculo-unificada-nfse",
+  "status": 200,
+  "resposta": {
+    "avisos": [],
+    "baseRG": 980.00,
+    "baseSN": null,
+    "erros": []
+  }
+}

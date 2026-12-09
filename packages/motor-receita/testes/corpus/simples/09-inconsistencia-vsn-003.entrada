@@ -1,0 +1,29 @@
+{
+  "metodo": "POST",
+  "rota": "/observabilidade/simples-nacional",
+  "tipo": "application/json",
+  "descricao": "valorImpostoSeletivo ausente (é obrigatório mesmo zerado): item INCONSISTENCIA_ENTRADA com VSN-003.",
+  "esperado": {
+    "status": 200,
+    "estado": "INCONSISTENCIA_ENTRADA",
+    "codigo": "VSN-003"
+  },
+  "corpo": {
+    "id": "sim",
+    "versao": "1.0.0",
+    "data": "2027-03-15",
+    "tpDoc": "55",
+    "CRT": "1",
+    "itens": [
+      {
+        "numero": 1,
+        "cAtivSN": "01",
+        "cClassTrib": "000001",
+        "ncm": "22030000",
+        "baseCalculo": "950.00",
+        "pIBSSN": "1.25",
+        "pCBSSN": "2.75"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+Conforma
+Copyright (C) 2026 Alberto Gabriel
+
+Este programa é software livre: você pode redistribuí-lo e modificá-lo nos termos da
+GNU Affero General Public License, versão 3, publicada pela Free Software Foundation
+(arquivo LICENSE). Quem oferece o Conforma, modificado ou não, como serviço pela rede
+precisa dar aos usuários acesso ao código-fonte correspondente.
+
+Este programa é distribuído sem nenhuma garantia. Veja o arquivo LICENSE.
+
+O Conforma não tem vínculo com a Receita Federal do Brasil.
+
+Partes de outros autores, que seguem as licenças delas:
+
+- Gerador do DANFSe, da Receita Federal do Brasil, sob a licença MIT
+  (apps/web/public/danfse/LICENSE). O código não fica neste repositório:
+  deploy/danfse/build.sh baixa o commit fixado e compila para WebAssembly.
+- wasm_exec.js, de The Go Authors, sob a licença BSD de 3 cláusulas
+  (apps/web/public/danfse/LICENSE-GO). Vem da instalação do Go, no mesmo build.
+- Fontes IBM Plex Sans (apps/worker/src/relatorio/fontes/), da IBM, sob a SIL Open
+  Font License 1.1 (apps/worker/src/relatorio/fontes/OFL.txt).
+- Motores da Calculadora RTC, regime regular e Simples Nacional, da Receita Federal do
+  Brasil, sob a licença MIT. Eles não ficam neste repositório: os Dockerfiles em
+  deploy/motores baixam o código de github.com/ReceitaFederal no commit fixado.

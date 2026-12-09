@@ -1,0 +1,25 @@
+{
+  "caso": "oficiais__validacoes__Teste_validacao_17_MunicipioNaoEncontradoException",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "POST",
+  "rota": "/observabilidade/regime-geral",
+  "status": 422,
+  "resposta": {
+    "detail": "O cálculo contém 1 erro(s).",
+    "instance": "/api/calculadora/observabilidade/regime-geral",
+    "status": 422,
+    "title": "Erros no processamento do cálculo",
+    "type": "about:blank",
+    "timestamp": "<data-hora>",
+    "errors": [
+      {
+        "type": "http://motor/api/calculadora/observabilidade/erros?codigo=REG-019",
+        "title": "Município não encontrado",
+        "code": "REG-019",
+        "pointer": "#/itens/-1",
+        "detail": "Município de código 9999990 não encontrado"
+      }
+    ]
+  }
+}

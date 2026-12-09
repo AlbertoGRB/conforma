@@ -1,0 +1,7 @@
+name = "conforma-email-entrada"
+main = "worker.ts"
+compatibility_date = "2026-11-01"
+
+# Sem segredo aqui. O segredo entra por: wrangler secret put SEGREDO_EMAIL
+[vars]
+WEBHOOK_URL = "https://app.conformafiscal.com.br/api/v1/webhooks/email"

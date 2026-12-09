@@ -1,0 +1,54 @@
+# Evolution API local, só para o teste de contrato (apps/web/adapters/evolution/contrato.test.ts).
+# Não é o ambiente de produção: lá a Evolution roda no Railway, sem domínio público (README).
+#
+#   EVOLUTION_API_KEY=qualquer-chave-local docker compose -f deploy/whatsapp/compose.yml up -d
+#   EVOLUTION_URL=http://127.0.0.1:8080 EVOLUTION_API_KEY=qualquer-chave-local pnpm exec vitest run apps/web/adapters/evolution/contrato.test.ts
+
+services:
+  evolution:
+    image: evoapicloud/evolution-api:v2.3.8@sha256:b2712c06caf333c7a7ade3bbbdd25f70c32abb74537ec75f786c24c99675deb3
+    depends_on:
+      banco:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      SERVER_URL: http://127.0.0.1:8080
+      AUTHENTICATION_API_KEY: ${EVOLUTION_API_KEY:?defina EVOLUTION_API_KEY}
+      DATABASE_PROVIDER: postgresql
+      DATABASE_CONNECTION_URI: postgresql://evolution:evolution-local@banco:5432/evolution
+      DATABASE_CONNECTION_CLIENT_NAME: conforma_local
+      CACHE_REDIS_ENABLED: "false"
+      CACHE_LOCAL_ENABLED: "true"
+      # O Conforma não guarda conteúdo de conversa: a Evolution também não.
+      DATABASE_SAVE_DATA_INSTANCE: "true"
+      DATABASE_SAVE_DATA_NEW_MESSAGE: "false"
+      DATABASE_SAVE_MESSAGE_UPDATE: "false"
+      DATABASE_SAVE_DATA_CONTACTS: "false"
+      DATABASE_SAVE_DATA_CHATS: "false"
+      DATABASE_SAVE_DATA_LABELS: "false"
+      DATABASE_SAVE_DATA_HISTORIC: "false"
+      WEBHOOK_GLOBAL_ENABLED: "false"
+      CONFIG_SESSION_PHONE_CLIENT: Conforma
+      DEL_INSTANCE: "false"
+      LOG_LEVEL: ERROR,WARN
+    volumes:
+      - evolution_instancias:/evolution/instances
+
+  banco:
+    image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    environment:
+      POSTGRES_USER: evolution
+      POSTGRES_PASSWORD: evolution-local
+      POSTGRES_DB: evolution
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U evolution -d evolution"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - evolution_banco:/var/lib/postgresql/data
+
+volumes:
+  evolution_instancias:
+  evolution_banco:

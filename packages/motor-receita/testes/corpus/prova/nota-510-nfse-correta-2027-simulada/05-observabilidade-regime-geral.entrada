@@ -1,0 +1,30 @@
+{
+  "metodo": "POST",
+  "rota": "/observabilidade/regime-geral",
+  "tipo": "application/json",
+  "corpo": {
+    "id": "prova-nfse-510",
+    "versao": "1.0.0",
+    "dhFatoGerador": "2027-03-10T00:00:00-03:00",
+    "municipio": 3550308,
+    "uf": "SP",
+    "tpDoc": 91,
+    "itens": [
+      {
+        "numero": 1,
+        "nbs": "115013000",
+        "cst": "000",
+        "cClassTrib": "000001",
+        "baseCalculo": 980.0,
+        "quantidade": 1,
+        "unidade": "UN",
+        "aliquotasNominais": {
+          "cbs": 8.8,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05
+        }
+      }
+    ]
+  },
+  "statusNaProva": 200
+}

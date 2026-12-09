@@ -1,0 +1,34 @@
+node_modules/
+.next/
+dist/
+coverage/
+playwright-report/
+test-results/
+.env
+.env*.local
+.env.*
+!.env.example
+.mcp.json
+*.log
+.DS_Store
+
+# Next / TypeScript
+next-env.d.ts
+*.tsbuildinfo
+.pnpm-store/
+
+# Cópias geradas pelo db:provar (migração pendente + teste numa transação)
+supabase/.provas/
+
+# Sessões do e2e
+e2e/.auth/
+
+# Lote de demonstração gerado pelo pnpm demo
+deploy/local/saida/
+
+# Gerador de DANFSe em WebAssembly (build em deploy/danfse, SHA-256 no VERSAO.json)
+apps/web/public/danfse/*.wasm
+apps/web/public/danfse/wasm_exec.js
+apps/web/public/danfse/danfse.*.wasm
+apps/web/public/danfse/wasm_exec.*.js
+apps/web/public/danfse/manifesto.json

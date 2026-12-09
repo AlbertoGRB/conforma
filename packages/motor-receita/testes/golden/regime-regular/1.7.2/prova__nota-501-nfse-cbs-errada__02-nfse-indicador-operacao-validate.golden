@@ -1,0 +1,15 @@
+{
+  "caso": "prova__nota-501-nfse-cbs-errada__02-nfse-indicador-operacao-validate",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "POST",
+  "rota": "/nfse/indicador-operacao/validate",
+  "status": 200,
+  "resposta": {
+    "cClassTrib": "000001",
+    "cIndOp": "100301",
+    "dataOcorrenciaFatoGerador": "2026-11-10",
+    "nbs": "115013000",
+    "valido": true
+  }
+}

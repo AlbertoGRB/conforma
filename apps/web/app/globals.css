@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/*
+  Tokens tirados do protótipo aprovado.
+  As telas usam só os nomes semânticos; o valor bruto fica ao lado.
+*/
+@theme {
+  --font-sans: var(--fonte-plex-sans), system-ui, sans-serif;
+  --font-mono: var(--fonte-plex-mono), ui-monospace, monospace;
+
+  --color-fundo: #f5f6f8;
+  --color-superficie: #ffffff;
+  --color-texto: #13202b;
+  --color-texto-suave: #3d4a56;
+  --color-texto-fraco: #5b6773;
+  --color-borda: #e2e5ea;
+  --color-borda-campo: #cdd2d9;
+  --color-linha: #eef0f3;
+
+  --color-primaria: #0e4d5c;
+  --color-primaria-forte: #0a3b47;
+  --color-primaria-texto: #0b3f4b;
+  --color-primaria-clara: #e5eff1;
+  --color-primaria-borda: #c7dde2;
+
+  --color-menu: #0f2b33;
+  --color-menu-cartao: #16363f;
+  --color-menu-ativo: #1f4e5a;
+  --color-menu-linha: #24505b;
+  --color-menu-texto: #c9d6da;
+  --color-menu-texto-fraco: #a9bcc2;
+  --color-destaque: #7fd1c0;
+
+  --color-sucesso: #17694c;
+  --color-sucesso-fundo: #e3f2ea;
+  --color-erro: #a3261b;
+  --color-erro-fundo: #fbe9e7;
+  --color-atencao: #8f4500;
+  --color-atencao-fundo: #fcefdc;
+  --color-info: #1d3a6e;
+  --color-info-fundo: #e9ecf8;
+
+  --radius-campo: 8px;
+  --radius-bloco: 10px;
+  --radius-cartao: 12px;
+}
+
+@layer base {
+  html {
+    background: var(--color-fundo);
+    color: var(--color-texto);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-primaria);
+    outline-offset: 2px;
+  }
+
+  a {
+    color: var(--color-primaria);
+  }
+
+  a:hover {
+    color: var(--color-primaria-forte);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# Vale para as imagens do web e do worker, que usam a raiz do repositório como contexto.
+# Os motores e a Evolution usam a própria pasta de deploy como contexto e não passam por aqui.
+
+# Nada de segredo na imagem: as variáveis entram pelo Railway.
+**/.env
+**/.env.*
+!**/.env.example
+
+**/node_modules
+**/.next
+.git
+**/*.log
+test-results
+playwright-report
+supabase/.temp
+supabase/.branches
+
+# O DANFSe é compilado dentro da imagem e conferido contra o VERSAO.json; a cópia local não entra.
+apps/web/public/danfse/*.wasm
+apps/web/public/danfse/wasm_exec*.js
+apps/web/public/danfse/manifesto.json
+
+# Só desenvolvimento e prova.
+prova-motor
+deploy/local/saida
+e2e

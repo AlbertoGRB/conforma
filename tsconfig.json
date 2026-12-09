@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "lib": ["es2023", "dom", "dom.iterable"],
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "rewriteRelativeImportExtensions": true
+  },
+  "include": [
+    "scripts/guardas/*.ts",
+    "deploy/local/*.ts",
+    "apps/worker/src/**/*.ts",
+    "packages/*/src/**/*.ts",
+    "packages/*/testes/**/*.ts"
+  ]
+}

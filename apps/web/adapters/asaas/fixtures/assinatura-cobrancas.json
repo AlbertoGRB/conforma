@@ -1,0 +1,33 @@
+{
+  "object": "list",
+  "hasMore": false,
+  "totalCount": 2,
+  "limit": 10,
+  "offset": 0,
+  "data": [
+    {
+      "object": "payment",
+      "id": "pay_080225913252",
+      "customer": "cus_000005401844",
+      "subscription": "sub_vqzkjvhg6l3b0t4e",
+      "value": 297.9,
+      "billingType": "UNDEFINED",
+      "status": "PENDING",
+      "dueDate": "2027-01-08",
+      "invoiceUrl": "https://sandbox.asaas.com/i/080225913252",
+      "deleted": false
+    },
+    {
+      "object": "payment",
+      "id": "pay_080225913251",
+      "customer": "cus_000005401844",
+      "subscription": "sub_vqzkjvhg6l3b0t4e",
+      "value": 297.9,
+      "billingType": "UNDEFINED",
+      "status": "PENDING",
+      "dueDate": "2026-12-08",
+      "invoiceUrl": "https://sandbox.asaas.com/i/080225913251",
+      "deleted": false
+    }
+  ]
+}

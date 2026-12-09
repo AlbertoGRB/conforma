@@ -1,0 +1,19 @@
+{
+  "name": "@conforma/motor-receita",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "golden:gerar": "node testes/ferramentas/golden-gerar.ts",
+    "golden:relatorio": "node testes/ferramentas/relatorio.ts",
+    "corpus:montar": "node testes/ferramentas/corpus-montar.ts",
+    "test:integracao": "vitest run --config vitest.integracao.config.ts"
+  },
+  "dependencies": {
+    "@conforma/dominio": "workspace:*",
+    "zod": "^4.1.0"
+  }
+}

@@ -1,0 +1,7 @@
+fontes/
+ferramentas/
+amostras/reais/
+amostras/carga/
+amostras/carga-nfse/
+*.log
+__pycache__/

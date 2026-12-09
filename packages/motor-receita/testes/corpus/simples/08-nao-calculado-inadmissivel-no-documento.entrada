@@ -1,0 +1,30 @@
+{
+  "metodo": "POST",
+  "rota": "/observabilidade/simples-nacional",
+  "tipo": "application/json",
+  "descricao": "Atividade 07 só existe na NFS-e: CATIVSN_INADMISSIVEL_NO_DOCUMENTO na NF-e.",
+  "esperado": {
+    "status": 200,
+    "estado": "NAO_CALCULADO",
+    "codigo": "CATIVSN_INADMISSIVEL_NO_DOCUMENTO"
+  },
+  "corpo": {
+    "id": "sim",
+    "versao": "1.0.0",
+    "data": "2027-03-15",
+    "tpDoc": "55",
+    "CRT": "1",
+    "itens": [
+      {
+        "numero": 1,
+        "cAtivSN": "07",
+        "cClassTrib": "000001",
+        "ncm": "22030000",
+        "baseCalculo": "950.00",
+        "valorImpostoSeletivo": "0.00",
+        "pIBSSN": "1.25",
+        "pCBSSN": "2.75"
+      }
+    ]
+  }
+}

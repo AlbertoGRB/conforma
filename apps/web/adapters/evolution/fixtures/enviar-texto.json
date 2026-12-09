@@ -1,0 +1,10 @@
+{
+  "key": {
+    "remoteJid": "5511987651234@s.whatsapp.net",
+    "fromMe": true,
+    "id": "3EB0C767D0F4A1B2C3D4"
+  },
+  "message": { "extendedTextMessage": { "text": "x" } },
+  "messageTimestamp": "1764076800",
+  "status": "PENDING"
+}

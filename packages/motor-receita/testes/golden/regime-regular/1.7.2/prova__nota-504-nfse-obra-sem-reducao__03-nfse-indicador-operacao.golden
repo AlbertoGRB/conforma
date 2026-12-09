@@ -1,0 +1,20 @@
+{
+  "caso": "prova__nota-504-nfse-obra-sem-reducao__03-nfse-indicador-operacao",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "GET",
+  "rota": "/nfse/indicador-operacao?dataOcorrenciaFatoGerador=2026-11-10&nbs=101011100",
+  "status": 200,
+  "resposta": [
+    {
+      "adquirenteExterior": false,
+      "cIndOp": "020201",
+      "codigoLocalFornecimento": 14,
+      "codigoLocalIncidencia": 6,
+      "localFornecimento": "Localidade do imóvel",
+      "localIncidencia": "Localidade do Imóvel",
+      "prestacaoServicoOnerosa": true,
+      "tipoOperacao": "Serviço prestado fisicamente sobre bem imóvel"
+    }
+  ]
+}

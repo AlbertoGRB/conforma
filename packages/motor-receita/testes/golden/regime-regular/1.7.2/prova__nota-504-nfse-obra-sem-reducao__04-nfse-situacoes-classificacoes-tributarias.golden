@@ -1,0 +1,22 @@
+{
+  "caso": "prova__nota-504-nfse-obra-sem-reducao__04-nfse-situacoes-classificacoes-tributarias",
+  "motor": "regime-regular",
+  "versao": "1.7.2",
+  "metodo": "GET",
+  "rota": "/nfse/situacoes-classificacoes-tributarias?nbs=101011100&data=2026-11-10",
+  "status": 200,
+  "resposta": [
+    {
+      "codigoSituacaoTributaria": "200",
+      "descricaoSituacaoTributaria": "Alíquota reduzida",
+      "codigoClassificacaoTributaria": "200045",
+      "descricaoClassificacaoTributaria": "Operações relacionadas a projetos de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística"
+    },
+    {
+      "codigoSituacaoTributaria": "200",
+      "descricaoSituacaoTributaria": "Alíquota reduzida",
+      "codigoClassificacaoTributaria": "200046",
+      "descricaoClassificacaoTributaria": "Operações com bens imóveis"
+    }
+  ]
+}

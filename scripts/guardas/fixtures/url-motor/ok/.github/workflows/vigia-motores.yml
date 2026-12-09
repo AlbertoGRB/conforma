@@ -1,0 +1,2 @@
+env:
+  MOTOR_SIMPLES_URL: http://localhost:8082

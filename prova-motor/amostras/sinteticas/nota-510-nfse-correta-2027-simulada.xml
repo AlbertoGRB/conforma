@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<NFSe xmlns="http://www.sped.fazenda.gov.br/nfse" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" versao="1.01">
+  <infNFSe Id="NFS41137002211111111000111000000000022826054848833960">
+    <xLocEmi>Londrina</xLocEmi>
+    <xLocPrestacao>Londrina</xLocPrestacao>
+    <nNFSe>510</nNFSe>
+    <cLocIncid>4113700</cLocIncid>
+    <xLocIncid>Londrina</xLocIncid>
+    <xTribNac>Análise e desenvolvimento de sistemas.</xTribNac>
+    <xTribMun>teste</xTribMun>
+    <xNBS>Serviços de construção de edificações residenciais de um e dois pavimentos</xNBS>
+    <verAplic>EmissorWeb_1.4.0</verAplic>
+    <ambGer>2</ambGer>
+    <tpEmis>1</tpEmis>
+    <procEmi>2</procEmi>
+    <cStat>100</cStat>
+    <dhProc>2027-03-10T10:00:00-03:00</dhProc>
+    <nDFSe>609</nDFSe>
+    <emit>
+      <CNPJ>11111111000111</CNPJ>
+      <IM>1111111</IM>
+      <xNome>EMPRESA EMITENTE EXEMPLO LTDA</xNome>
+      <enderNac>
+        <xLgr>RUA EXEMPLO</xLgr>
+        <nro>100</nro>
+        <xCpl>SALA 1</xCpl>
+        <xBairro>CENTRO</xBairro>
+        <cMun>4113700</cMun>
+        <UF>PR</UF>
+        <CEP>00000000</CEP>
+      </enderNac>
+    </emit>
+    <valores>
+      <vBC>1000.00</vBC>
+      <pAliqAplic>2.00</pAliqAplic>
+      <vISSQN>20.00</vISSQN>
+      <vLiq>1000.00</vLiq>
+    </valores>
+    <IBSCBS>
+      <cLocalidadeIncid>3550308</cLocalidadeIncid>
+      <xLocalidadeIncid>São Paulo</xLocalidadeIncid>
+      <pRedutor>0.00</pRedutor>
+      <valores>
+        <vBC>980.00</vBC>
+        <vCalcReeRepRes>0.00</vCalcReeRepRes>
+        <uf>
+          <pIBSUF>0.05</pIBSUF>
+          <pAliqEfetUF>0.05</pAliqEfetUF>
+        </uf>
+        <mun>
+          <pIBSMun>0.05</pIBSMun>
+          <pAliqEfetMun>0.05</pAliqEfetMun>
+        </mun>
+        <fed>
+          <pCBS>8.80</pCBS>
+          <pAliqEfetCBS>8.80</pAliqEfetCBS>
+        </fed>
+      </valores>
+      <totCIBS>
+        <vTotNF>1000.00</vTotNF>
+        <gIBS>
+          <vIBSTot>0.98</vIBSTot>
+          <gIBSUFTot>
+            <vIBSUF>0.49</vIBSUF>
+          </gIBSUFTot>
+          <gIBSMunTot>
+            <vIBSMun>0.49</vIBSMun>
+          </gIBSMunTot>
+        </gIBS>
+        <gCBS>
+          <vCBS>86.24</vCBS>
+        </gCBS>
+      </totCIBS>
+    </IBSCBS>
+    <DPS versao="1.01">
+      <infDPS Id="DPS411370021111111100011100900000000000001255">
+        <tpAmb>2</tpAmb>
+        <dhEmi>2027-03-10T09:59:00-03:00</dhEmi>
+        <verAplic>EmissorWeb_1.4.0</verAplic>
+        <serie>900</serie>
+        <nDPS>510</nDPS>
+        <dCompet>2027-03-10</dCompet>
+        <tpEmit>1</tpEmit>
+        <cLocEmi>4113700</cLocEmi>
+        <prest>
+          <CNPJ>11111111000111</CNPJ>
+          <IM>1111111</IM>
+          <regTrib>
+            <opSimpNac>1</opSimpNac>
+            <regEspTrib>0</regEspTrib>
+          </regTrib>
+        </prest>
+        <toma>
+          <CNPJ>22222222000122</CNPJ>
+          <xNome>TOMADOR EXEMPLO LTDA</xNome>
+          <end>
+            <endNac>
+              <cMun>3550308</cMun>
+              <CEP>00000000</CEP>
+            </endNac>
+            <xLgr>RUA EXEMPLO</xLgr>
+            <nro>200</nro>
+            <xBairro>CENTRO</xBairro>
+          </end>
+        </toma>
+        <serv>
+          <locPrest>
+            <cLocPrestacao>4113700</cLocPrestacao>
+          </locPrest>
+          <cServ>
+            <cTribNac>010101</cTribNac>
+            <cTribMun>003</cTribMun>
+            <xDescServ>dfssdhsd</xDescServ>
+            <cNBS>115013000</cNBS>
+          </cServ>
+        </serv>
+        <valores>
+          <vServPrest>
+            <vServ>1000.00</vServ>
+          </vServPrest>
+          <trib>
+            <tribMun>
+              <tribISSQN>1</tribISSQN>
+              <tpRetISSQN>1</tpRetISSQN>
+            </tribMun>
+            <totTrib>
+              <pTotTrib>
+                <pTotTribFed>0.01</pTotTribFed>
+                <pTotTribEst>0.01</pTotTribEst>
+                <pTotTribMun>0.01</pTotTribMun>
+              </pTotTrib>
+            </totTrib>
+          </trib>
+        </valores>
+        <IBSCBS>
+          <finNFSe>0</finNFSe>
+          <indFinal>0</indFinal>
+          <cIndOp>100301</cIndOp>
+          <indDest>0</indDest>
+          <valores>
+            <trib>
+              <gIBSCBS>
+                <CST>000</CST>
+                <cClassTrib>000001</cClassTrib>
+              </gIBSCBS>
+            </trib>
+          </valores>
+        </IBSCBS>
+      </infDPS>
+    </DPS>
+  </infNFSe>
+  <ds:Signature>
+    <ds:SignedInfo>
+      <ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#WithComments" />
+      <ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" />
+      <ds:Reference URI="#NFS41137002211111111000111000000000022826054848833960">
+        <ds:Transforms>
+          <ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+          <ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#WithComments" />
+        </ds:Transforms>
+        <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" />
+        <ds:DigestValue>wqYD2WmtM0VXNBmk9m5iSKkjYtSOL+0ovp5MS3lRRW4=</ds:DigestValue>
+      </ds:Reference>
+    </ds:SignedInfo>
+    <ds:SignatureValue>AAAA</ds:SignatureValue>
+    <ds:KeyInfo>
+      <ds:X509Data>
+        <ds:X509Certificate>AAAA</ds:X509Certificate>
+      </ds:X509Data>
+    </ds:KeyInfo>
+  </ds:Signature>
+</NFSe>

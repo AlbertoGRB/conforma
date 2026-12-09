@@ -1,0 +1,33 @@
+{
+  "caso": "simples__06-nao-calculado-cativsn-ausente",
+  "motor": "simples-nacional",
+  "versao": "1.0.2",
+  "metodo": "POST",
+  "rota": "/observabilidade/simples-nacional",
+  "status": 200,
+  "resposta": {
+    "oper": {
+      "data": "2027-03-15",
+      "tpDoc": "55",
+      "CRT": "1"
+    },
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "NAO_CALCULADO",
+        "motivoEstado": {
+          "codigo": "CATIVSN_AUSENTE",
+          "descricao": "O código de atividade do Simples Nacional (cAtivSN) não foi informado; sem ele o IBS e a CBS do item não são calculados (NT 2026.005, §5.3.3)."
+        },
+        "tribCalc": {
+          "vRBSNitem": "950.00",
+          "tpRBSN": 1,
+          "tpRBSNDescricao": "Receita bruta - interna"
+        }
+      }
+    ],
+    "total": {
+      "vRBSNtot": "950.00"
+    }
+  }
+}

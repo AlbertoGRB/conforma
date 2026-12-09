@@ -1,0 +1,7 @@
+{
+  "metodo": "GET",
+  "rota": "/nfse/indicador-operacao?dataOcorrenciaFatoGerador=2026-11-10&nbs=115013000",
+  "tipo": "application/json",
+  "corpo": null,
+  "statusNaProva": 200
+}

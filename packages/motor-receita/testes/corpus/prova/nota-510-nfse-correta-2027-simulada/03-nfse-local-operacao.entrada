@@ -1,0 +1,7 @@
+{
+  "metodo": "GET",
+  "rota": "/nfse/local-operacao?cIndOp=100301&dataOcorrenciaFatoGerador=2027-03-10",
+  "tipo": "application/json",
+  "corpo": null,
+  "statusNaProva": 200
+}
