@@ -1,0 +1,25 @@
+{
+  "caso": "oficiais__validacoes__Teste_validacao_12_IncompatibilidadeSuspensaoException",
+  "motor": "regime-regular",
+  "versao": "1.7.3",
+  "metodo": "POST",
+  "rota": "/observabilidade/regime-geral",
+  "status": 200,
+  "resposta": {
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "INCONSISTENCIA_ENTRADA",
+        "erros": [
+          {
+            "type": "http://motor/api/calculadora/observabilidade/erros?codigo=REG-010",
+            "title": "Incompatibilidade com suspensão",
+            "code": "REG-010",
+            "pointer": "#/itens/0/tributacaoRegular/cClassTrib",
+            "detail": "Classificação tributária (cClassTrib) 550001 e situação tributária (CST) 550 incompatíveis com suspensão"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "caso": "prova__nota-18304-desconto-fora-da-base__02-base-calculo-base-calculo-unificada",
+  "motor": "regime-regular",
+  "versao": "1.7.3",
+  "metodo": "POST",
+  "rota": "/base-calculo/base-calculo-unificada",
+  "status": 200,
+  "resposta": {
+    "avisos": [],
+    "baseIS": 900.00,
+    "baseRG": 900.00,
+    "baseSN": 900.00
+  }
+}

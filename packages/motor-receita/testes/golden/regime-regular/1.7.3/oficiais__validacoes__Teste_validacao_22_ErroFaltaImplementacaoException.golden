@@ -1,0 +1,25 @@
+{
+  "caso": "oficiais__validacoes__Teste_validacao_22_ErroFaltaImplementacaoException",
+  "motor": "regime-regular",
+  "versao": "1.7.3",
+  "metodo": "POST",
+  "rota": "/observabilidade/regime-geral",
+  "status": 200,
+  "resposta": {
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "NAO_IMPLEMENTADO",
+        "erros": [
+          {
+            "type": "http://motor/api/calculadora/observabilidade/erros?codigo=CAL-007",
+            "title": "Classificação tributária em desenvolvimento",
+            "code": "CAL-007",
+            "pointer": "#/itens/0/cClassTrib",
+            "detail": "A classificação tributária 620001 ainda não possui tratamento tributário implementado na Calculadora. Essa funcionalidade está prevista no roadmap e será disponibilizada em versão futura."
+          }
+        ]
+      }
+    ]
+  }
+}

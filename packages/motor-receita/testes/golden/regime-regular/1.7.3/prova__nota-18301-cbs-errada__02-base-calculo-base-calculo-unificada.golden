@@ -1,0 +1,14 @@
+{
+  "caso": "prova__nota-18301-cbs-errada__02-base-calculo-base-calculo-unificada",
+  "motor": "regime-regular",
+  "versao": "1.7.3",
+  "metodo": "POST",
+  "rota": "/base-calculo/base-calculo-unificada",
+  "status": 200,
+  "resposta": {
+    "avisos": [],
+    "baseIS": 1000.00,
+    "baseRG": 1000.00,
+    "baseSN": 1000.00
+  }
+}

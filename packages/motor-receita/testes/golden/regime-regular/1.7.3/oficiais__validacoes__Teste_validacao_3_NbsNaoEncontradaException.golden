@@ -1,0 +1,25 @@
+{
+  "caso": "oficiais__validacoes__Teste_validacao_3_NbsNaoEncontradaException",
+  "motor": "regime-regular",
+  "versao": "1.7.3",
+  "metodo": "POST",
+  "rota": "/observabilidade/regime-geral",
+  "status": 200,
+  "resposta": {
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "INCONSISTENCIA_ENTRADA",
+        "erros": [
+          {
+            "type": "http://motor/api/calculadora/observabilidade/erros?codigo=REG-003",
+            "title": "NBS não encontrada",
+            "code": "REG-003",
+            "pointer": "#/itens/0/nbs",
+            "detail": "NBS de código 999999999 não encontrada para a data 2026-01-01"
+          }
+        ]
+      }
+    ]
+  }
+}

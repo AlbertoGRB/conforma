@@ -1,0 +1,9 @@
+{
+  "caso": "prova__nota-509-nfse-prestador-do-simples__01-xml-validate",
+  "motor": "regime-regular",
+  "versao": "1.7.3",
+  "metodo": "POST",
+  "rota": "/xml/validate?tipo=nfse&subtipo=nota",
+  "status": 200,
+  "resposta": true
+}
